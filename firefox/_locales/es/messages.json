@@ -1,0 +1,62 @@
+{
+  "extensionName": {
+    "message": "GitSwap",
+    "description": "Nombre de la extensión"
+  },
+  "extensionDescription": {
+    "message": "Intercambia fácilmente entre un repositorio de GitHub y su GitHub Pages correspondiente.",
+    "description": "Descripción de la extensión"
+  },
+  "actionTitle": {
+    "message": "GitSwap - Intercambiar entre repositorio y páginas de GitHub (Alt+G o Ctrl+Shift+G)",
+    "description": "Título para el botón de acción del navegador"
+  },
+  "currentPage": {
+    "message": "Página actual",
+    "description": "Etiqueta para la sección de página actual en el popup"
+  },
+  "targetPage": {
+    "message": "Página destino",
+    "description": "Etiqueta para la sección de página destino en el popup"
+  },
+  "noTargetFound": {
+    "message": "Esta página no es un repositorio de GitHub o un sitio de GitHub Pages",
+    "description": "Mensaje mostrado cuando no se encuentra URL destino"
+  },
+  "goToTarget": {
+    "message": "Ir al destino",
+    "description": "Texto para el botón de ir"
+  },
+  "copyUrl": {
+    "message": "Copiar URL",
+    "description": "Texto para el botón de copiar URL"
+  },
+  "copied": {
+    "message": "¡Copiado!",
+    "description": "Texto mostrado cuando la URL se copia"
+  },
+  "openInNewTab": {
+    "message": "Abrir en nueva pestaña",
+    "description": "Etiqueta para la configuración de nueva pestaña"
+  },
+  "footerText": {
+    "message": "GitSwap v1.0 - Intercambiar entre repositorios y páginas de GitHub",
+    "description": "Texto del pie de página en el popup"
+  },
+  "errorInvalidTab": {
+    "message": "No se pudo obtener información de la pestaña actual",
+    "description": "Mensaje de error para pestaña inválida"
+  },
+  "errorInitialization": {
+    "message": "Error al inicializar la extensión",
+    "description": "Mensaje de error para fallo de inicialización"
+  },
+  "errorNavigation": {
+    "message": "Error al navegar a la URL destino",
+    "description": "Mensaje de error para fallo de navegación"
+  },
+  "errorCopy": {
+    "message": "Error al copiar la URL",
+    "description": "Mensaje de error para fallo al copiar"
+  }
+}

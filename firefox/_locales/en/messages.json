@@ -1,0 +1,62 @@
+{
+  "extensionName": {
+    "message": "GitSwap",
+    "description": "Name of the extension"
+  },
+  "extensionDescription": {
+    "message": "Easily switch between a GitHub repository and its corresponding GitHub Pages site.",
+    "description": "Description of the extension"
+  },
+  "actionTitle": {
+    "message": "GitSwap - Switch between GitHub repo and pages (Alt+G or Ctrl+Shift+G)",
+    "description": "Title for the browser action button"
+  },
+  "currentPage": {
+    "message": "Current page",
+    "description": "Label for current page section in popup"
+  },
+  "targetPage": {
+    "message": "Target page",
+    "description": "Label for target page section in popup"
+  },
+  "noTargetFound": {
+    "message": "This page is not a GitHub repository or GitHub Pages site",
+    "description": "Message shown when no target URL is found"
+  },
+  "goToTarget": {
+    "message": "Go to target",
+    "description": "Text for the go button"
+  },
+  "copyUrl": {
+    "message": "Copy URL",
+    "description": "Text for the copy URL button"
+  },
+  "copied": {
+    "message": "Copied!",
+    "description": "Text shown when URL is copied"
+  },
+  "openInNewTab": {
+    "message": "Open in new tab",
+    "description": "Label for new tab setting"
+  },
+  "footerText": {
+    "message": "GitSwap v1.0 - Switch between GitHub repos and pages",
+    "description": "Footer text in popup"
+  },
+  "errorInvalidTab": {
+    "message": "Could not get current tab information",
+    "description": "Error message for invalid tab"
+  },
+  "errorInitialization": {
+    "message": "Failed to initialize extension",
+    "description": "Error message for initialization failure"
+  },
+  "errorNavigation": {
+    "message": "Failed to navigate to target URL",
+    "description": "Error message for navigation failure"
+  },
+  "errorCopy": {
+    "message": "Failed to copy URL",
+    "description": "Error message for copy failure"
+  }
+}

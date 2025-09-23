@@ -1,8 +1,8 @@
 # GitSwap
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Chrome Web Store](https://img.shields.io/badge/Chrome-Web%20Store-green.svg)](https://chrome.google.com/webstore)
-[![Firefox Add-ons](https://img.shields.io/badge/Firefox-Add--ons-orange.svg)](https://addons.mozilla.org)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome-Web%20Store-green.svg)](https://chromewebstore.google.com/detail/gitswap/amjgpclcdgafkgonkclbfhnepkelplid?hl=es)
+[![Firefox Add-ons](https://img.shields.io/badge/Firefox-Add--ons-orange.svg)](https://addons.mozilla.org/es-ES/firefox/addon/gitswap/)
 
 A browser extension that makes it effortless to switch between GitHub repositories and their corresponding GitHub Pages websites.
 
@@ -187,9 +187,9 @@ Este proyecto está licenciado bajo la Licencia Pública General de GNU v3.0 - c
 
 ## 📞 Support
 
-- **Bug Reports**: [GitHub Issues](https://github.com/username/gitswap/issues)
-- **Feature Requests**: [GitHub Discussions](https://github.com/username/gitswap/discussions)
-- **Documentation**: [Wiki](https://github.com/username/gitswap/wiki)
+- **Bug Reports**: [GitHub Issues](https://github.com/jjdeharo/gitswap/issues)
+- **Feature Requests**: [GitHub Discussions](https://github.com/jjdeharo/gitswap/discussions)
+- **Documentation**: [Wiki](https://github.com/jjdeharo/gitswap/wiki)
 
 ## 🌟 Star History
 

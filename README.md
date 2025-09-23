@@ -103,6 +103,10 @@ npm run build
 npm run package
 ```
 
+### 🗒️ Release Notes
+
+- 1.0.1: Preserve subfolders and files when switching between GitHub repo and GitHub Pages (supports tree/blob paths). No permission changes. See CHANGELOG.md for details.
+
 ### 🤝 Contributing
 
 1. Fork the repository
@@ -176,6 +180,10 @@ Consulta la sección en inglés para instrucciones detalladas de desarrollo.
 Este proyecto está licenciado bajo la Licencia Pública General de GNU v3.0 - consulta el archivo [LICENSE](LICENSE) para más detalles.
 
 ---
+
+## 🗒️ Notas de la Versión
+
+- 1.0.1: Ahora se preservan subcarpetas y archivos al cambiar entre el repositorio de GitHub y GitHub Pages (soporte de rutas tree/blob). Sin cambios de permisos. Consulta CHANGELOG.md para más información.
 
 ## 📞 Support
 

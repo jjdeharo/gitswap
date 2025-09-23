@@ -1,6 +1,6 @@
 {
   "name": "gitswap",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Browser extension to easily switch between GitHub repositories and their corresponding GitHub Pages sites",
   "scripts": {
     "test": "echo 'Manual testing required - see test-urls.md' && exit 0",
@@ -10,8 +10,8 @@
     "build": "npm run clean && npm run copy-assets",
     "clean": "rm -rf dist/",
     "copy-assets": "mkdir -p dist/chrome dist/firefox && cp -r chromium/* dist/chrome/ && cp -r firefox/* dist/firefox/",
-    "package:chrome": "cd dist/chrome && zip -r ../gitswap-chrome-v1.0.0.zip . -x '*.DS_Store' '*/.*'",
-    "package:firefox": "cd dist/firefox && zip -r ../gitswap-firefox-v1.0.0.zip . -x '*.DS_Store' '*/.*'",
+    "package:chrome": "cd dist/chrome && zip -r ../gitswap-chrome-v1.0.1.zip . -x '*.DS_Store' '*/.*'",
+    "package:firefox": "cd dist/firefox && zip -r ../gitswap-firefox-v1.0.1.zip . -x '*.DS_Store' '*/.*'",
     "package": "npm run build && npm run package:chrome && npm run package:firefox",
     "lint": "echo 'No linting configured - all files manually reviewed'",
     "dev:chrome": "echo 'Load chromium/ folder as unpacked extension in Chrome'",

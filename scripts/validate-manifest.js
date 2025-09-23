@@ -51,8 +51,8 @@ function validateBasicStructure(manifest, browser) {
         throw new Error('Missing required fields: name, version, or description');
     }
     
-    if (manifest.version !== '1.0.0') {
-        throw new Error(`Expected version 1.0.0, got ${manifest.version}`);
+    if (manifest.version !== '1.0.1') {
+        throw new Error(`Expected version 1.0.1, got ${manifest.version}`);
     }
     
     // Check localization

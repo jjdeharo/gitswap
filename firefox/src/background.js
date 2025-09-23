@@ -56,12 +56,36 @@ function determineTargetUrl(url) {
                 
                 // Validar nombres de usuario y repositorio (básico)
                 if (isValidGitHubName(user) && isValidGitHubName(repo)) {
-                    // Caso especial: repositorio principal de GitHub Pages (user.github.io)
-                    if (repo === `${user}.github.io`) {
-                        targetUrl = `https://${user}.github.io/`;
+                    const afterRepo = pathParts.slice(2);
+                    // Mapeo avanzado: preservar subrutas de carpetas/archivos cuando sea posible
+                    if (afterRepo.length >= 2 && (afterRepo[0] === 'tree' || afterRepo[0] === 'blob')) {
+                        const type = afterRepo[0];
+                        const branch = afterRepo[1];
+                        const subPath = afterRepo.slice(2).join('/');
+                        const pagesBase = repo === `${user}.github.io` 
+                            ? `https://${user}.github.io`
+                            : `https://${user}.github.io/${repo}`;
+
+                        if (subPath) {
+                            if (type === 'tree') {
+                                // Carpeta → carpeta en Pages (servirá index.html si existe)
+                                targetUrl = `${pagesBase}/${subPath.replace(/^\//,'')}/`;
+                            } else {
+                                // Archivo → mismo archivo en Pages
+                                targetUrl = `${pagesBase}/${subPath.replace(/^\//,'')}`;
+                            }
+                        } else {
+                            // Sin subruta tras branch
+                            targetUrl = `${pagesBase}/`;
+                        }
                     } else {
-                        // Repositorio normal de proyecto
-                        targetUrl = `https://${user}.github.io/${repo}/`;
+                        // Caso especial: repositorio principal de GitHub Pages (user.github.io)
+                        if (repo === `${user}.github.io`) {
+                            targetUrl = `https://${user}.github.io/`;
+                        } else {
+                            // Repositorio normal de proyecto
+                            targetUrl = `https://${user}.github.io/${repo}/`;
+                        }
                     }
                 }
             }
@@ -74,11 +98,20 @@ function determineTargetUrl(url) {
             if (isValidGitHubName(user)) {
                 const pathParts = pathname.split('/').filter(p => p && p.trim());
                 
+                const DEFAULT_BRANCH = 'main';
                 if (pathParts.length >= 1) {
-                    // Caso 2a: https://usuario.github.io/repositorio
+                    // Caso 2a: https://usuario.github.io/repositorio[/subruta]
                     const repo = pathParts[0];
+                    const subPath = pathParts.slice(1).join('/');
                     if (isValidGitHubName(repo)) {
-                        targetUrl = `https://github.com/${user}/${repo}`;
+                        if (subPath) {
+                            // Heurística: si parece archivo con extensión, usar blob; si no, tree
+                            const looksLikeFile = /\.[a-z0-9]{1,8}$/i.test(subPath);
+                            const kind = looksLikeFile ? 'blob' : 'tree';
+                            targetUrl = `https://github.com/${user}/${repo}/${kind}/${DEFAULT_BRANCH}/${subPath}`;
+                        } else {
+                            targetUrl = `https://github.com/${user}/${repo}`;
+                        }
                     }
                 } else {
                     // Caso 2b: https://usuario.github.io/ (página principal)
